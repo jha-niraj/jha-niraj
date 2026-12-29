@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=F59E0B&center=true&vCenter=true&width=620&height=40&lines=Niraj+Kumar+Jha;Full+Stack+Engineer+%40+Creatr;I+build+AI+products+end+to+end;Pipelines%2C+integrations%2C+and+the+plumbing" alt="Niraj Kumar Jha" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=F59E0B&center=true&vCenter=true&width=620&height=40&lines=Niraj+Kumar+Jha;Forward+Deployed+Engineer+%40+Creatr;I+build+AI+products+end+to+end;Pipelines%2C+integrations%2C+and+the+plumbing" alt="Niraj Kumar Jha" />
 
 <p>
   <a href="https://nirajjha.in/portfolio"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=F59E0B" alt="Portfolio" /></a>
